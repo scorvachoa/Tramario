@@ -54,8 +54,8 @@ Las secciones numéricas sin indicador de bloque se importan como periodo comple
 Clona el repositorio y ejecuta:
 
 ```bash
-git clone https://github.com/scorvachoa/course-scheduler-uc-web.git
-cd course-scheduler-uc-web
+git clone https://github.com/scorvachoa/Tramario.git
+cd Tramario
 npm ci
 npm run dev
 ```
