@@ -6,6 +6,8 @@
 
 Planifica tu horario de la Universidad Continental, compara alternativas y organiza tus cursos en un solo lugar.
 
+[**Abrir Tramario ↗**](https://tramario.vercel.app/)
+
 **Next.js · React · TypeScript**
 
 [Inicio rápido](#inicio-rápido) · [Características](#características) · [Desarrollo](#desarrollo) · [Despliegue](#despliegue)
@@ -174,6 +176,8 @@ No ejecutes `build` y `typecheck` al mismo tiempo: Next.js regenera los tipos de
 Conserva `package-lock.json` en el repositorio. Las dependencias, compilaciones, resultados de pruebas y archivos locales de entorno están excluidos mediante `.gitignore`.
 
 ## Despliegue
+
+Aplicación publicada: [tramario.vercel.app](https://tramario.vercel.app/).
 
 El proyecto está preparado para desplegarse en Vercel con la siguiente configuración:
 
