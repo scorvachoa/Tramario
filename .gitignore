@@ -1,0 +1,28 @@
+# Dependencias y compilación de Next.js
+node_modules/
+.next/
+.vercel/
+/out/
+/dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Variables locales; las plantillas sí pueden versionarse
+.env*
+!.env.example
+!.env.*.example
+
+# Pruebas, cobertura y archivos generados
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/coverage/
+/tmp/
+/output/
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
